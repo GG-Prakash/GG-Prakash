@@ -23,7 +23,13 @@
   <img src="assets/contributions.svg" width="840" alt="Monthly public contributions over the last year" />
 </p>
 
-Public activity on this account, by month. It redraws itself every Monday.
+<!-- contributions:start -->
+**37** contributions · **16** active days · **6** active months
+
+Mar 11 · May 5 · Jun 4 · Oct 4 · Nov 2 · Dec 11
+<!-- contributions:end -->
+
+Public activity on this account, updated automatically every day.
 
 ## 🤝 Contribute with me
 

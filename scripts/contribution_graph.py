@@ -1,7 +1,11 @@
-"""Draws assets/contributions.svg from public GitHub contribution data.
+"""Keeps the contribution section of the profile up to date.
 
-Run by .github/workflows/contribution-graph.yml. Standard library only.
-If GitHub cannot be reached the script stops and the last graph stays in place.
+1. Reads the real numbers from GitHub.
+2. Redraws assets/contributions.svg.
+3. Rewrites the numbers in README.md, between the two contributions markers.
+
+Run every day by .github/workflows/contribution-graph.yml. Standard library only.
+If GitHub cannot be reached it stops with an error and changes nothing.
 """
 import datetime as dt
 import json
@@ -10,7 +14,10 @@ import pathlib
 import urllib.request
 
 USER = "GG-Prakash"
-OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "contributions.svg"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "assets" / "contributions.svg"
+README = ROOT / "README.md"
+START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 QUERY = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
 totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
 
@@ -29,7 +36,8 @@ def fetch():
     return [[(d["date"], d["contributionCount"]) for d in w["contributionDays"]] for w in weeks]
 
 
-def render(weeks):
+def summarise(weeks):
+    """Totals for the year, and a count for each of the last 12 calendar months."""
     days = [d for w in weeks for d in w]
     active = [d for d, c in days if c]
     stats = [
@@ -43,6 +51,11 @@ def render(weeks):
         n = end.year * 12 + end.month - 1 - back
         key = f"{n // 12}-{n % 12 + 1:02d}"
         months.append((dt.date(n // 12, n % 12 + 1, 1).strftime("%b"), sum(c for d, c in days if d[:7] == key)))
+    return stats, months
+
+
+def render(weeks):
+    stats, months = summarise(weeks)
     W, H, x0, x1, y0, y1 = 840, 420, 52, 788, 196, 352
     top = max(4, max(v for _, v in months))
     pts = [(x0 + (x1 - x0) * i / 11, y1 - (y1 - y0) * v / top) for i, (_, v) in enumerate(months)]
@@ -73,5 +86,23 @@ def render(weeks):
     return "\n".join(s) + "\n</svg>\n"
 
 
+def text(weeks):
+    stats, months = summarise(weeks)
+    return (" · ".join(f"**{n}** {label}" for n, label in stats) + "\n\n"
+            + " · ".join(f"{m} {v}" for m, v in months if v))
+
+
+def update_readme(old, new_text):
+    if old.count(START) != 1 or old.count(END) != 1:
+        raise SystemExit("README.md must contain each contributions marker once")
+    head, rest = old.split(START)
+    return f"{head}{START}\n{new_text}\n{END}{rest.split(END)[1]}"
+
+
 if __name__ == "__main__":
-    OUT.write_text(render(fetch()), encoding="utf-8")
+    weeks = fetch()
+    svg = render(weeks)
+    readme = update_readme(README.read_text(encoding="utf-8"), text(weeks))
+    OUT.write_text(svg, encoding="utf-8")
+    README.write_text(readme, encoding="utf-8")
+    print(text(weeks))
