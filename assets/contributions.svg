@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img">
+<title>36 public contributions on 15 days in the last year</title>
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d5fbf" stop-opacity=".28"/><stop offset="1" stop-color="#1d5fbf" stop-opacity=".04"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}</style>
+<rect x=".75" y=".75" width="838.5" height="418.5" rx="16" fill="#ffffff" stroke="#cfd9e6" stroke-width="1.5"/>
+<text x="36" y="80" font-size="56" font-weight="700" fill="#14213d">36</text><text x="36" y="116" font-size="25" fill="#46536a">contributions</text>
+<text x="306" y="80" font-size="56" font-weight="700" fill="#1d5fbf">15</text><text x="306" y="116" font-size="25" fill="#46536a">active days</text>
+<text x="576" y="80" font-size="56" font-weight="700" fill="#0f766e">6</text><text x="576" y="116" font-size="25" fill="#46536a">active months</text>
+<path d="M52 352H788" stroke="#cfd9e6" stroke-width="1.5"/><path d="M52.0 352.0C85.5 352.0 85.5 352.0 118.9 352.0C152.4 352.0 152.4 196.0 185.8 196.0C219.3 196.0 219.3 352.0 252.7 352.0C286.2 352.0 286.2 281.1 319.6 281.1C353.1 281.1 353.1 295.3 386.5 295.3C420.0 295.3 420.0 352.0 453.5 352.0C486.9 352.0 486.9 352.0 520.4 352.0C553.8 352.0 553.8 352.0 587.3 352.0C620.7 352.0 620.7 295.3 654.2 295.3C687.6 295.3 687.6 323.6 721.1 323.6C754.5 323.6 754.5 210.2 788.0 210.2L788 352L52 352Z" fill="url(#a)"/><path d="M52.0 352.0C85.5 352.0 85.5 352.0 118.9 352.0C152.4 352.0 152.4 196.0 185.8 196.0C219.3 196.0 219.3 352.0 252.7 352.0C286.2 352.0 286.2 281.1 319.6 281.1C353.1 281.1 353.1 295.3 386.5 295.3C420.0 295.3 420.0 352.0 453.5 352.0C486.9 352.0 486.9 352.0 520.4 352.0C553.8 352.0 553.8 352.0 587.3 352.0C620.7 352.0 620.7 295.3 654.2 295.3C687.6 295.3 687.6 323.6 721.1 323.6C754.5 323.6 754.5 210.2 788.0 210.2" fill="none" stroke="#1d5fbf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="390" font-size="22" fill="#66738a" text-anchor="middle">Jan</text>
+<text x="118.9" y="390" font-size="22" fill="#66738a" text-anchor="middle">Feb</text>
+<text x="185.8" y="390" font-size="22" fill="#14213d" text-anchor="middle">Mar</text>
+<circle cx="185.8" cy="196.0" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="185.8" y="180.0" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">11</text>
+<text x="252.7" y="390" font-size="22" fill="#66738a" text-anchor="middle">Apr</text>
+<text x="319.6" y="390" font-size="22" fill="#14213d" text-anchor="middle">May</text>
+<circle cx="319.6" cy="281.1" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="319.6" y="265.1" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">5</text>
+<text x="386.5" y="390" font-size="22" fill="#14213d" text-anchor="middle">Jun</text>
+<circle cx="386.5" cy="295.3" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="386.5" y="279.3" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">4</text>
+<text x="453.5" y="390" font-size="22" fill="#66738a" text-anchor="middle">Jul</text>
+<text x="520.4" y="390" font-size="22" fill="#66738a" text-anchor="middle">Aug</text>
+<text x="587.3" y="390" font-size="22" fill="#66738a" text-anchor="middle">Sep</text>
+<text x="654.2" y="390" font-size="22" fill="#14213d" text-anchor="middle">Oct</text>
+<circle cx="654.2" cy="295.3" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="654.2" y="279.3" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">4</text>
+<text x="721.1" y="390" font-size="22" fill="#14213d" text-anchor="middle">Nov</text>
+<circle cx="721.1" cy="323.6" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="721.1" y="307.6" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">2</text>
+<text x="788.0" y="390" font-size="22" fill="#14213d" text-anchor="middle">Dec</text>
+<circle cx="788.0" cy="210.2" r="7" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="788.0" y="194.2" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">10</text>
+</svg>
